@@ -1,0 +1,8 @@
+streamlit>=1.40,<2.0
+crewai[litellm]>=1.0.0,<2.0.0
+ddgs>=9.0.0
+pymupdf>=1.24.0
+pytesseract>=0.3.13
+pillow>=10.4.0
+# Fixes the old-SQLite problem of ChromaDB (used inside CrewAI) on Streamlit Cloud (Linux only)
+pysqlite3-binary; sys_platform == "linux"
